@@ -1,0 +1,29 @@
+import csv, os
+from datetime import datetime
+import serial
+
+PORT = "COM3"   
+BAUD = 115200
+OUT = "sensor_log.csv"
+
+new_file = not os.path.exists(OUT) or os.path.getsize(OUT) == 0
+with serial.Serial(PORT, BAUD, timeout=2) as ser, open(OUT, "a", newline="") as f:
+    writer = csv.writer(f)
+    if new_file:
+        writer.writerow(["time", "soil_raw", "soil_pct", "temp_c", "rh_pct"])
+    print("Logging... press Ctrl+C to stop")
+    try:
+        while True:
+            line = ser.readline().decode(errors="ignore").strip()
+            parts = line.split(",")
+            if len(parts) != 4:
+                continue
+            try:
+                vals = [float(p) for p in parts]
+            except ValueError:
+                continue
+            writer.writerow([datetime.now().isoformat(timespec="seconds")] + vals)
+            f.flush()
+            print(line)
+    except KeyboardInterrupt:
+        print("Stopped")
