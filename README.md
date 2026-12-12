@@ -24,3 +24,6 @@ Water: ~1730
 Moist Soil: ~2700
 
 DataReporter Script is final arduino script that returns data for use by python csvlogger script to put into a more human viewable csv file.
+
+Footprints in KiCad
+<img width="1150" height="586" alt="image" src="https://github.com/user-attachments/assets/3c0b620a-9c55-4853-9bdc-5977dd96e3b8" />
