@@ -1902,6 +1902,259 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(junction
+		(at 83.82 113.03)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cacb590d-ce19-4df2-9365-db6dfa18c8b3")
+	)
+	(no_connect
+		(at 69.85 69.85)
+		(uuid "0c016e25-6d65-4e20-995c-8f6cbce8c939")
+	)
+	(no_connect
+		(at 69.85 100.33)
+		(uuid "0eccd562-3fad-4297-9dcf-3844ac76959c")
+	)
+	(no_connect
+		(at 69.85 95.25)
+		(uuid "16652128-5ce4-439c-a951-d7cccd3ebafe")
+	)
+	(no_connect
+		(at 80.01 57.15)
+		(uuid "18f2fc59-a1e5-4e97-99ca-64aa5298a4c3")
+	)
+	(no_connect
+		(at 95.25 87.63)
+		(uuid "2c0ab541-3e55-490f-b894-f084570ba306")
+	)
+	(no_connect
+		(at 69.85 87.63)
+		(uuid "3ce5cda0-eb43-4cf1-972f-2dbee603931e")
+	)
+	(no_connect
+		(at 95.25 90.17)
+		(uuid "429b7130-a11a-49e2-a69f-a6f430005633")
+	)
+	(no_connect
+		(at 95.25 77.47)
+		(uuid "445a362f-a634-48f1-8d3a-5e42d2840e14")
+	)
+	(no_connect
+		(at 69.85 80.01)
+		(uuid "4a4edc14-5c34-4693-bb58-74dffd3c118c")
+	)
+	(no_connect
+		(at 69.85 82.55)
+		(uuid "4c6b81ed-bdfb-48ea-9ab2-1ed02e7aca66")
+	)
+	(no_connect
+		(at 69.85 77.47)
+		(uuid "51c17207-2298-4ef8-b4e8-d80eb81237f6")
+	)
+	(no_connect
+		(at 95.25 85.09)
+		(uuid "68e80685-0399-4cca-8fb1-0b412ad7ac21")
+	)
+	(no_connect
+		(at 69.85 97.79)
+		(uuid "6ea6d2fc-f4ca-489d-b1c8-a42e8236c2ff")
+	)
+	(no_connect
+		(at 87.63 57.15)
+		(uuid "87324dc6-f037-4404-bc7b-04c893bbbb3b")
+	)
+	(no_connect
+		(at 95.25 100.33)
+		(uuid "87578a3c-400e-4b65-8b35-98bb495ea67c")
+	)
+	(no_connect
+		(at 69.85 92.71)
+		(uuid "91eca4c1-1125-404c-b8c0-2effb38ca05e")
+	)
+	(no_connect
+		(at 69.85 67.31)
+		(uuid "b1cd506b-11f4-4e86-add9-cf52caf9ce9e")
+	)
+	(no_connect
+		(at 95.25 69.85)
+		(uuid "bf8d7f97-f89c-487d-abe8-9384dac53048")
+	)
+	(no_connect
+		(at 69.85 74.93)
+		(uuid "c99cd98b-9793-402b-b4ac-ee4c5a944fc2")
+	)
+	(no_connect
+		(at 95.25 97.79)
+		(uuid "ceadf51a-1f28-4f43-81f0-503dab36e9b0")
+	)
+	(no_connect
+		(at 69.85 85.09)
+		(uuid "e2927e2d-675d-4a43-86eb-ae5658495e97")
+	)
+	(no_connect
+		(at 95.25 67.31)
+		(uuid "ec57f233-1380-42bf-8318-c274d058b66d")
+	)
+	(no_connect
+		(at 69.85 90.17)
+		(uuid "ef957821-0e53-40b1-8a4d-a22dd1fe66e1")
+	)
+	(wire
+		(pts
+			(xy 82.55 107.95) (xy 82.55 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14cf5765-e232-46e6-bd3b-d4dafe7b7540")
+	)
+	(wire
+		(pts
+			(xy 85.09 107.95) (xy 85.09 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e7fe300-54d0-4ce5-b1a9-2cd9ab632bcd")
+	)
+	(wire
+		(pts
+			(xy 82.55 113.03) (xy 83.82 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f3daf48-f61a-486a-85a8-3f2762f0e637")
+	)
+	(wire
+		(pts
+			(xy 83.82 113.03) (xy 85.09 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b674a63c-7d67-465b-95b2-d47ff321d1a5")
 	)
 	(label "SCL"
 		(at 95.25 95.25 0)
@@ -1933,6 +2186,16 @@
 		)
 		(uuid "162a7c70-e347-44ef-8f9a-cf583ed183c4")
 	)
+	(label "3V3"
+		(at 149.86 109.22 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "17acd0b4-0de6-4d70-ad5f-7dddbe00a57e")
+	)
 	(label "GND"
 		(at 85.09 107.95 0)
 		(effects
@@ -1952,6 +2215,16 @@
 			(justify left bottom)
 		)
 		(uuid "3b73cb2a-4461-40c3-a3ba-c3a4a99d125f")
+	)
+	(label "3V3"
+		(at 95.25 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "402678ae-ba2b-4e2b-9e2a-36af24ba7f5c")
 	)
 	(label "LED"
 		(at 69.85 72.39 0)
@@ -2013,6 +2286,26 @@
 		)
 		(uuid "8b218a0a-5d35-4221-8866-027df71a5a1a")
 	)
+	(label "Q"
+		(at 113.03 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9d9f01ef-e952-4f96-bdc3-6c2cf34a0c9e")
+	)
+	(label "SCL"
+		(at 149.86 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a6f4beee-6155-4601-b6ff-170e4959e378")
+	)
 	(label "GND"
 		(at 135.89 121.92 0)
 		(effects
@@ -2022,6 +2315,16 @@
 			(justify left bottom)
 		)
 		(uuid "a6fce18e-855a-4645-ae60-4b146fabdc6f")
+	)
+	(label "SDA"
+		(at 149.86 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "a9568a78-a2ff-422d-af7d-f8ad27e74318")
 	)
 	(label "GND"
 		(at 113.03 78.74 0)
@@ -2033,6 +2336,16 @@
 		)
 		(uuid "c65e50c8-efb1-4f31-a99b-814d985668f6")
 	)
+	(label "GND"
+		(at 118.11 127 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c8caa69a-03df-4bd2-8232-32bab94736e6")
+	)
 	(label "SCL"
 		(at 113.03 81.28 0)
 		(effects
@@ -2042,6 +2355,16 @@
 			(justify left bottom)
 		)
 		(uuid "d653e591-e708-4cdd-b121-3a32a6e49c58")
+	)
+	(label "3V3"
+		(at 149.86 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9c4aa64-354a-4772-9cd9-1f48ef2e36f7")
 	)
 	(label "3V3"
 		(at 113.03 73.66 0)
@@ -2073,6 +2396,16 @@
 		)
 		(uuid "ecb63420-22d1-4e40-a362-3afc30b8e9a5")
 	)
+	(label "GND"
+		(at 83.82 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "effb8722-1457-485e-9621-0555d04c3574")
+	)
 	(label "LED"
 		(at 149.86 83.82 0)
 		(effects
@@ -2082,6 +2415,16 @@
 			(justify left bottom)
 		)
 		(uuid "f73cb33c-06a9-49b9-a5d2-b6599bb8ec14")
+	)
+	(label "SOIL"
+		(at 118.11 119.38 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa85f898-a14f-4c62-901b-a81a11593bd5")
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")
@@ -2117,7 +2460,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
 			(at 68.0785 122.8094 0)
 			(hide yes)
 			(show_name no)
@@ -2193,7 +2536,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
 			(at 118.11 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -2278,7 +2621,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 88.9 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2357,7 +2700,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 148.082 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -2406,6 +2749,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 83.82 113.03 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "49788400-e3a5-4ae3-b2e6-bde8c13dcb35")
+		(property "Reference" "#FLG01"
+			(at 83.82 111.125 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 83.82 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 83.82 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ae59182e-7b6c-4f68-abc3-b75e16de486a")
+		)
+		(instances
+			(project "SoilSensorNode"
+				(path "/63d45906-fef4-4a24-8268-3d470337a8ea"
+					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 149.86 87.63 0)
 		(unit 1)
@@ -2439,7 +2860,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 148.082 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -2688,7 +3109,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
 			(at 59.69 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2764,7 +3185,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical"
 			(at 118.11 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -2844,7 +3265,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100E-9"
+		(property "Value" "100nF"
 			(at 121.92 124.7139 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2855,7 +3276,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 118.11 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -2937,7 +3358,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
 			(at 49.53 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -3011,7 +3432,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_THT:LED_D5.0mm"
 			(at 139.7 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -3104,7 +3525,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 148.082 113.03 90)
 			(hide yes)
 			(show_name no)
@@ -3186,7 +3607,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
 			(at 40.64 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -3262,7 +3683,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 100.33 123.19 0)
 			(hide yes)
 			(show_name no)
