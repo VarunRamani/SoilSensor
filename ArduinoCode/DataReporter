@@ -1,0 +1,41 @@
+#include <Adafruit_SHT4x.h>
+
+Adafruit_SHT4x sht4;
+
+const int SOIL_PIN = A0;
+const int LED_PIN = 2;          
+const int DRY = 3150;           
+const int WET = 2700;           
+const unsigned long INTERVAL_MS = 1000;  
+
+int readSoilAvg() {
+  long sum = 0;
+  for (int i = 0; i < 20; i++) { sum += analogRead(SOIL_PIN); delay(5); }
+  return sum / 20;
+}
+
+void setup() {
+  Serial.begin(115200);
+  analogReadResolution(12);
+  pinMode(LED_PIN, OUTPUT);
+  if (!sht4.begin()) { Serial.println("SHT4x not found"); while (1) delay(10); }
+  sht4.setPrecision(SHT4X_HIGH_PRECISION);
+  sht4.setHeater(SHT4X_NO_HEATER);
+}
+
+//report data in csv applicable format for python use
+void loop() {
+  digitalWrite(LED_PIN, HIGH);
+  sensors_event_t humidity, temp;
+  sht4.getEvent(&humidity, &temp);
+  int raw = readSoilAvg();
+  float pct = constrain(100.0 * (DRY - raw) / (DRY - WET), 0, 100);
+
+  Serial.print(raw); Serial.print(",");
+  Serial.print(pct, 1); Serial.print(",");
+  Serial.print(temp.temperature, 2); Serial.print(",");
+  Serial.println(humidity.relative_humidity, 1);
+
+  digitalWrite(LED_PIN, LOW);
+  delay(INTERVAL_MS);
+}
