@@ -2116,6 +2116,10 @@
 		(at 69.85 90.17)
 		(uuid "ef957821-0e53-40b1-8a4d-a22dd1fe66e1")
 	)
+	(no_connect
+		(at 113.03 76.2)
+		(uuid "f7471f85-cc50-4175-a6ec-b60c4877da79")
+	)
 	(wire
 		(pts
 			(xy 82.55 107.95) (xy 82.55 113.03)
@@ -2536,7 +2540,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
 			(at 118.11 101.6 0)
 			(hide yes)
 			(show_name no)
