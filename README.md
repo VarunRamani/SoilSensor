@@ -27,3 +27,6 @@ DataReporter Script is final arduino script that returns data for use by python 
 
 Footprints in KiCad
 <img width="1122" height="534" alt="image" src="https://github.com/user-attachments/assets/b650fe3a-ce94-44c1-90f7-49181d631121" />
+Final PCB Schematic
+<img width="1048" height="1236" alt="image" src="https://github.com/user-attachments/assets/d0f71ec4-6e31-4861-b91f-088a89906480" />
+
